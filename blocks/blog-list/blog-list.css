@@ -1,0 +1,72 @@
+/* Blog list — card grid matching Frescopa source `.cards` design.
+   Source values: grid repeat(auto-fill, minmax(257px, 1fr)) gap 24px;
+   card radius 5px, shadow rgba(0,0,0,0.15) 0 2px 6px, white bg, margin 16px;
+   image aspect 4/3 object-fit cover; title Baskerville 24px/30px burgundy;
+   description Roboto 18px/24px burgundy. */
+
+.blog-list .blog-list-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
+  gap: 24px;
+}
+
+.blog-list .blog-list-card {
+  position: relative;
+  list-style: none;
+  border-radius: 5px;
+  box-shadow: rgb(0 0 0 / 15%) 0 2px 6px;
+  background-color: var(--background-color, #fff);
+  overflow: hidden;
+}
+
+.blog-list .blog-list-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: normal;
+}
+
+.blog-list .blog-list-card-link:hover {
+  text-decoration: none;
+}
+
+.blog-list .blog-list-card-image {
+  line-height: 0;
+}
+
+.blog-list .blog-list-card-image img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.blog-list .blog-list-card-body {
+  margin: 16px;
+}
+
+.blog-list .blog-list-card-title {
+  margin: 19.2px 0 6px;
+  font-family: var(--heading-font-family, Baskerville, serif);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 30px;
+  color: var(--text-color, #58181d);
+  letter-spacing: normal;
+}
+
+.blog-list .blog-list-card-description {
+  margin: 0;
+  font-family: var(--body-font-family, Roboto, sans-serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--text-color, #58181d);
+}

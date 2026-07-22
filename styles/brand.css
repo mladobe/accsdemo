@@ -1,0 +1,89 @@
+/* Frescopa brand tokens — migrated from https://www.frescopacommerce.com/ */
+:root {
+  /* Fonts */
+  --heading-font-family: "Baskerville", "Libre Baskerville", "Playfair Display", georgia, "Times New Roman", serif;
+  --body-font-family: "Roboto", helvetica, arial, sans-serif;
+
+  /* Brand colors (from source styles.css --frescopa-color-* tokens) */
+  --frescopa-color-background: #f4e9dc;
+  --frescopa-color-brand: #a33532;
+  --frescopa-color-primary: #00647d;
+  --frescopa-color-secondary: #dc6e52;
+  --frescopa-color-tertiary: #eba439;
+  --frescopa-color-text: #58181d;
+  --frescopa-color-black: #2c2c2c;
+  --frescopa-burgundy: #58181d;
+  --frescopa-yellow: #eba439;
+  --frescopa-blue: #00647d;
+  --background-color: #fff;
+  --text-color: #58181d;
+  --link-color: #58181d;
+  --link-hover-color: #8a2a32;
+
+  /* Map onto commerce-boilerplate brand tokens so shared components inherit the brand */
+  --color-brand-500: #58181d;
+  --color-brand-600: #4a1418;
+  --color-brand-700: #3a0f13;
+
+  /* Spacing */
+  --section-padding: 40px;
+  --nav-height: 70px;
+
+  /* Heading sizes (desktop) */
+  --heading-size-xxl: 48px;
+  --heading-size-xl: 48px;
+  --heading-size-l: 36px;
+  --heading-size-m: 28px;
+  --heading-size-s: 22px;
+  --heading-size-xs: 18px;
+}
+
+/* Section style variants (mapped from source section metadata) */
+main .section.blue {
+  background-color: var(--frescopa-color-primary);
+  color: #fff;
+}
+
+main .section.blue h1,
+main .section.blue h2,
+main .section.blue h3,
+main .section.blue h4,
+main .section.blue h5,
+main .section.blue h6,
+main .section.blue p,
+main .section.blue a:any-link {
+  color: #fff;
+}
+
+main .section.beige {
+  background-color: var(--frescopa-color-background);
+}
+
+main .section.black {
+  background-color: var(--frescopa-color-black);
+  color: #fff;
+}
+
+main .section.columns {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (max-width: 1199px) {
+  main .section.columns {
+    gap: 40px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 899px) {
+  main .section.columns {
+    flex-direction: column;
+    padding: 0;
+  }
+}

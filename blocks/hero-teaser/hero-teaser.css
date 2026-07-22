@@ -1,0 +1,157 @@
+/* Block: hero-teaser -- design migrated from https://www.frescopacommerce.com/ (teaser block) */
+
+/* Let the block span the full section width (override .section > div max-width/padding) */
+.hero-teaser-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+/* Block shell: rounded card, image fills, content overlays on the left */
+.hero-teaser {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: rgb(235 164 57); /* fallback behind image, matches source teaser bg */
+  min-height: 490px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Row 1 = background image cell wrapper (fills block, behind content) */
+.hero-teaser > div:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  margin: 0;
+}
+
+/* Row 2 = foreground content cell */
+.hero-teaser > div:last-child {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 540px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Eyebrow: small uppercase burgundy label (first paragraph) */
+.hero-teaser > div:last-child p:first-child {
+  margin: 0;
+  font-family: var(--body-font-family);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: var(--frescopa-burgundy);
+}
+
+.hero-teaser > div:last-child > div {
+  margin: 0;
+}
+
+/* Background image fills the image cell */
+.hero-teaser > div:first-child > div,
+.hero-teaser > div:first-child picture {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+.hero-teaser > div:first-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  display: block;
+}
+
+/* Heading: large white Baskerville serif */
+.hero-teaser h1,
+.hero-teaser h2,
+.hero-teaser h3,
+.hero-teaser h4,
+.hero-teaser h5,
+.hero-teaser h6 {
+  margin: 8px 0 0;
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: normal;
+  color: #fff;
+}
+
+/* CTA: teal pill button. Reset EDS button auto-decoration first. */
+.hero-teaser > div:last-child p:last-child {
+  margin: 16px 0 0;
+}
+
+.hero-teaser .button-container {
+  margin: 16px 0 0;
+}
+
+main .hero-teaser a:any-link,
+main .hero-teaser a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  max-width: max-content;
+  margin: 0;
+  border: 0;
+  border-radius: 24px;
+  padding: 8px 19.2px;
+  background-color: rgb(0 100 125); /* teal CTA from source */
+  color: #fff;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 1.28px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+main .hero-teaser a:any-link:hover,
+main .hero-teaser a.button:any-link:hover {
+  background-color: rgb(0 82 103);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* When no background image is authored, keep text readable on the yellow bg */
+.hero-teaser.no-image h1,
+.hero-teaser.no-image h2,
+.hero-teaser.no-image h3,
+.hero-teaser.no-image h4,
+.hero-teaser.no-image h5,
+.hero-teaser.no-image h6 {
+  color: var(--frescopa-burgundy);
+}
+
+@media (min-width: 900px) {
+  .hero-teaser > div:last-child {
+    padding: 10px 87px;
+    max-width: 540px;
+  }
+
+  .hero-teaser h1,
+  .hero-teaser h2,
+  .hero-teaser h3,
+  .hero-teaser h4,
+  .hero-teaser h5,
+  .hero-teaser h6 {
+    font-size: 56px;
+    line-height: 56px;
+  }
+}

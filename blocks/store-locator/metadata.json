@@ -1,0 +1,36 @@
+{
+  "variantName": "store-locator",
+  "baseBlock": "store-locator",
+  "version": "1.0.0",
+  "created": "2026-07-22T04:04:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.frescopacommerce.com/",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "wide",
+    "purpose": "interactive-map",
+    "imagePattern": "none"
+  },
+  "contentPattern": {
+    "structure": "heading + search input + embedded map",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "store / location finder sections with an embedded map"
+    ],
+    "notSuitableFor": [
+      "static content sections"
+    ]
+  },
+  "developerFollowUp": "Custom interactive block. Runtime Google Maps integration, store-location data source, and search behavior are NOT implemented by migration - implement during development.",
+  "usage": {
+    "pagesUsing": ["/index", "/signup"],
+    "reuseCount": 2,
+    "lastUsed": "2026-07-22T04:30:00.000Z"
+  }
+}

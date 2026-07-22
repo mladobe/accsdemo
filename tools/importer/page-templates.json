@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "home",
+      "urls": [
+        "https://www.frescopacommerce.com/"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/",
+      "coverageGaps": [],
+      "description": "Homepage with hero teaser, store locator, top-sellers cards, product tiles, feature cards, and rewards CTA.",
+      "blocks": [
+        {
+          "name": "hero-teaser",
+          "instances": ["body > main > div.section.teaser-container .teaser.block", ".teaser.block"]
+        },
+        {
+          "name": "store-locator",
+          "instances": ["body > main > div.section.store-locator-container .store-locator.block", ".store-locator.block"]
+        },
+        {
+          "name": "cards-product",
+          "instances": ["body > main > div.section.background.cards-container .cards.block"]
+        },
+        {
+          "name": "cards-tiles",
+          "instances": ["body > main > div.section.card-tiles.cards-container .cards.block"]
+        },
+        {
+          "name": "cards-feature",
+          "instances": ["body > main > div.section.home.cards-container .cards.block"]
+        },
+        {
+          "name": "hero-reward",
+          "instances": ["body > main > div.section.reward-container .reward.block", ".reward.block"]
+        }
+      ],
+      "sections": [
+        {"id": "home-1", "name": "Hero Teaser", "selector": "body > main > div.section.teaser-container", "style": null, "blocks": ["hero-teaser"], "defaultContent": []},
+        {"id": "home-2", "name": "Store Locator", "selector": "body > main > div.section.store-locator-container", "style": null, "blocks": ["store-locator"], "defaultContent": []},
+        {"id": "home-3", "name": "Top Sellers", "selector": "body > main > div.section.background.cards-container", "style": null, "blocks": ["cards-product"], "defaultContent": ["body > main > div.section.background.cards-container h2"]},
+        {"id": "home-4", "name": "Shop All Tiles", "selector": "body > main > div.section.card-tiles.cards-container", "style": null, "blocks": ["cards-tiles"], "defaultContent": ["body > main > div.section.card-tiles.cards-container h2"]},
+        {"id": "home-5", "name": "Feature Cards", "selector": "body > main > div.section.home.cards-container", "style": null, "blocks": ["cards-feature"], "defaultContent": []},
+        {"id": "home-6", "name": "Rewards CTA", "selector": "body > main > div.section.reward-container", "style": null, "blocks": ["hero-reward"], "defaultContent": []}
+      ]
+    },
+    {
+      "name": "product-listing",
+      "urls": [
+        "https://www.frescopacommerce.com/coffee",
+        "https://www.frescopacommerce.com/tea",
+        "https://www.frescopacommerce.com/accessories",
+        "https://www.frescopacommerce.com/machines"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/coffee",
+      "coverageGaps": [],
+      "description": "Commerce category / product-listing page with a category hero teaser and a product-list block.",
+      "blocks": [
+        {
+          "name": "hero-teaser",
+          "instances": ["body > main > div.section.teaser-container .teaser.block", ".teaser.block"]
+        },
+        {
+          "name": "product-list-page",
+          "instances": ["body > main div.product-list-page-custom.block", ".product-list-page-custom.block", ".product-list-page.block"]
+        }
+      ],
+      "sections": [
+        {"id": "plp-1", "name": "Category Hero", "selector": "body > main > div.section.teaser-container", "style": null, "blocks": ["hero-teaser"], "defaultContent": []},
+        {"id": "plp-2", "name": "Product Listing", "selector": ["body > main > div.section.product-list-page-custom-container", "body > main > div.section.store-locator-container"], "style": null, "blocks": ["product-list-page"], "defaultContent": ["body > main > div.section.product-list-page-custom-container h3"]}
+      ]
+    },
+    {
+      "name": "content-page",
+      "urls": [
+        "https://www.frescopacommerce.com/about-us",
+        "https://www.frescopacommerce.com/contact-us",
+        "https://www.frescopacommerce.com/sustainability",
+        "https://www.frescopacommerce.com/business",
+        "https://www.frescopacommerce.com/locations",
+        "https://www.frescopacommerce.com/subscription"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/contact-us",
+      "coverageGaps": [],
+      "description": "Editorial content page: rich-text sections (headings, paragraphs, lists) with an optional image callout section.",
+      "blocks": [
+        {
+          "name": "hero-reward",
+          "instances": ["body > main > div.section:nth-of-type(3) .teaser.block", "body > main .teaser.dark.right.block"]
+        }
+      ],
+      "sections": [
+        {"id": "content-1", "name": "Intro Banner", "selector": "body > main > div.section:nth-of-type(1)", "style": "blue", "blocks": [], "defaultContent": ["body > main > div.section:nth-of-type(1) h1", "body > main > div.section:nth-of-type(1) p"]},
+        {"id": "content-2", "name": "Body Content", "selector": "body > main > div.section:nth-of-type(2)", "style": null, "blocks": [], "defaultContent": ["body > main > div.section:nth-of-type(2) h2", "body > main > div.section:nth-of-type(2) p"]},
+        {"id": "content-3", "name": "Callout Banner", "selector": "body > main > div.section:nth-of-type(3)", "style": null, "blocks": ["hero-reward"], "defaultContent": []}
+      ]
+    },
+    {
+      "name": "blog-index",
+      "urls": [
+        "https://www.frescopacommerce.com/blog"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/blog",
+      "coverageGaps": [],
+      "description": "Blog landing page with a hero teaser and a blog-list block.",
+      "blocks": [
+        {
+          "name": "hero-teaser",
+          "instances": ["body > main .teaser.block", ".teaser.block"]
+        },
+        {
+          "name": "blog-list",
+          "instances": ["body > main .blog-list.block", ".blog-list.block"]
+        }
+      ],
+      "sections": [
+        {"id": "blog-idx-1", "name": "Blog Hero", "selector": ["body > main > div.teaser-wrapper", "body > main > div.section.teaser-container"], "style": null, "blocks": ["hero-teaser"], "defaultContent": []},
+        {"id": "blog-idx-2", "name": "Blog List", "selector": ["body > main > div.blog-list-wrapper", "body > main > div.section.blog-list-container"], "style": null, "blocks": ["blog-list"], "defaultContent": []}
+      ]
+    },
+    {
+      "name": "blog-article",
+      "urls": [
+        "https://www.frescopacommerce.com/blog/whats-in-a-name",
+        "https://www.frescopacommerce.com/blog/moments-that-matter",
+        "https://www.frescopacommerce.com/blog/brew-better-days",
+        "https://www.frescopacommerce.com/blog/cafe-vibes"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/blog/whats-in-a-name",
+      "coverageGaps": [],
+      "description": "Blog article page with an article title and body content.",
+      "blocks": [],
+      "sections": [
+        {"id": "blog-art-1", "name": "Article Body", "selector": "body > main > div.section", "style": null, "blocks": [], "defaultContent": ["body > main > div.section h1", "body > main > div.section p"]}
+      ]
+    },
+    {
+      "name": "subscription-article",
+      "urls": [
+        "https://www.frescopacommerce.com/subscription/article-page",
+        "https://www.frescopacommerce.com/subscription/article-page1"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/subscription/article-page1",
+      "coverageGaps": [],
+      "description": "Subscription/editorial article with a teaser hero (title + subhead) and body content.",
+      "blocks": [
+        {
+          "name": "hero-teaser",
+          "instances": ["body > main > div.section:nth-of-type(1) .teaser.block", "body > main .teaser.block"]
+        }
+      ],
+      "sections": [
+        {"id": "sub-1", "name": "Teaser Hero", "selector": "body > main > div.section:nth-of-type(1)", "style": null, "blocks": ["hero-teaser"], "defaultContent": ["body > main > div.section:nth-of-type(1) h1", "body > main > div.section:nth-of-type(1) h6"]},
+        {"id": "sub-2", "name": "Body Content", "selector": "body > main > div.section:nth-of-type(2)", "style": null, "blocks": [], "defaultContent": ["body > main > div.section:nth-of-type(2) p"]}
+      ]
+    },
+    {
+      "name": "forms-page",
+      "urls": [
+        "https://www.frescopacommerce.com/subscription/article-page1/forms-demo"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/subscription/article-page1/forms-demo",
+      "coverageGaps": [],
+      "description": "Forms-demo page. Source renders an empty main (no authored form block); imports as an empty content shell.",
+      "blocks": [],
+      "sections": [
+        {"id": "forms-1", "name": "Empty Section", "selector": "body > main > div.section", "style": null, "blocks": [], "defaultContent": []}
+      ]
+    },
+    {
+      "name": "utility-page",
+      "urls": [
+        "https://www.frescopacommerce.com/quiz",
+        "https://www.frescopacommerce.com/signup",
+        "https://www.frescopacommerce.com/search",
+        "https://www.frescopacommerce.com/cart",
+        "https://www.frescopacommerce.com/mini-cart",
+        "https://www.frescopacommerce.com/nav",
+        "https://www.frescopacommerce.com/footer",
+        "https://www.frescopacommerce.com/en"
+      ],
+      "representativeUrl": "https://www.frescopacommerce.com/signup",
+      "coverageGaps": [],
+      "description": "Thin/dynamic app and fragment pages (quiz, signup, search, cart, mini-cart, nav and footer fragments, locale root) whose content is mostly mounted at runtime. Authored content is minimal (e.g. /signup has a banner image + store-locator strip).",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "instances": ["body > main > div.section.store-locator-container .store-locator.block", ".store-locator.block"]
+        }
+      ],
+      "sections": [
+        {"id": "util-1", "name": "Banner", "selector": "body > main > div.section.columns-container", "style": "columns", "blocks": [], "defaultContent": ["body > main > div.section.columns-container picture"]},
+        {"id": "util-2", "name": "Store Locator Strip", "selector": "body > main > div.section.store-locator-container", "style": null, "blocks": ["store-locator"], "defaultContent": []}
+      ]
+    }
+  ]
+}

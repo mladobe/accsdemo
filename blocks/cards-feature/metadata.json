@@ -1,0 +1,37 @@
+{
+  "variantName": "cards-feature",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-07-22T04:04:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.frescopacommerce.com/",
+    "originPage": "homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + description + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "2-up large feature cards",
+      "promo cards with a prominent image, heading, description and CTA"
+    ],
+    "notSuitableFor": [
+      "compact category tiles (use cards-tiles)",
+      "dense product grids (use cards-product)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-07-22T04:04:00.000Z"
+  }
+}

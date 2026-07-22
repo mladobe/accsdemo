@@ -1,0 +1,41 @@
+{
+  "variantName": "blog-list",
+  "baseBlock": "blog-list",
+  "version": "1.0.0",
+  "created": "2026-07-22T04:22:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.frescopacommerce.com/blog",
+    "originPage": "blog index (blog-index template)",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "blog-list",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "auto-populated grid of post cards (image + title + description + link)",
+    "buttonCount": 0,
+    "imageCount": 0,
+    "dynamic": true,
+    "dataSource": "query-index (/query-index.json), filtered by path prefix /blog/"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "blog landing / index pages",
+      "auto-populated lists of articles or posts",
+      "news / editorial listing pages driven by a query-index"
+    ],
+    "notSuitableFor": [
+      "hand-authored card grids (use cards / cards-tiles instead)",
+      "product listings (use commerce product-list-page)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/blog"],
+    "reuseCount": 1,
+    "lastUsed": "2026-07-22T04:22:00.000Z"
+  },
+  "notes": "New project-specific dynamic block. No vanilla base exists locally or in the library; renders an empty placeholder at authoring time and populates blog-post cards at runtime from a query-index. Optional authored config rows: 'index' (query-index URL), 'path'/'prefix' (path filter, default /blog/), 'limit' (max posts)."
+}

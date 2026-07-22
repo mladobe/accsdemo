@@ -1,0 +1,38 @@
+{
+  "variantName": "hero-teaser",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-07-22T04:04:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.frescopacommerce.com/",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "background image + eyebrow + heading + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "top-of-page teaser banners",
+      "promotional hero banners with a background image",
+      "single-CTA hero sections"
+    ],
+    "notSuitableFor": [
+      "content-heavy sections",
+      "multi-column layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index", "/coffee", "/blog", "/subscription/article-page1"],
+    "reuseCount": 4,
+    "lastUsed": "2026-07-22T04:30:00.000Z"
+  }
+}
