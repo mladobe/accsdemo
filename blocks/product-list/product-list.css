@@ -1,0 +1,59 @@
+.product-list > ul {
+  list-style: none;
+  margin: var(--spacing-medium, 24px) 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-medium, 24px);
+}
+
+@media (min-width: 900px) {
+  .product-list > ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.product-list > ul > li {
+  border: 1px solid var(--color-neutral-400, #d6d6d6);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-list > ul > li h3,
+.product-list > ul > li h4 {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  color: var(--text-color, #58181d);
+  margin: 0 0 0.4em;
+}
+
+.product-list > ul > li p {
+  font-family: var(--body-font-family);
+  color: var(--text-color, #58181d);
+  line-height: 1.5;
+  margin: 0 0 0.6em;
+}
+
+.product-list > ul > li p strong {
+  font-size: 18px;
+}
+
+.product-list > ul > li a:any-link {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 8px 20px;
+  border: 2px solid var(--frescopa-color-primary, #00647d);
+  border-radius: 24px;
+  color: var(--frescopa-color-primary, #00647d);
+  font-family: var(--body-font-family);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.product-list > ul > li a:any-link:hover {
+  background-color: var(--frescopa-color-primary, #00647d);
+  color: #fff;
+}

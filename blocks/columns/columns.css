@@ -31,3 +31,28 @@
     order: unset;
   }
 }
+
+/* Frescopa brand treatment for testimonial blockquotes */
+.columns blockquote {
+  margin: 0;
+  padding: 24px;
+  border-left: 4px solid var(--frescopa-color-tertiary, #eba439);
+  background-color: var(--frescopa-color-background, #f4e9dc);
+  border-radius: 4px;
+}
+
+.columns blockquote p {
+  font-family: var(--body-font-family);
+  color: var(--text-color, #58181d);
+  line-height: 1.55;
+  margin: 0 0 0.6em;
+}
+
+.columns blockquote p:first-child {
+  font-style: italic;
+}
+
+.columns blockquote p:last-child {
+  margin-bottom: 0;
+  font-weight: 500;
+}

@@ -35,3 +35,53 @@
     padding: 40px 32px;
   }
 }
+
+/* Frescopa brand treatment for content hero (no background image) */
+.hero:not(:has(picture)) {
+  background-color: var(--frescopa-color-primary, #00647d);
+  padding: 64px 24px;
+}
+
+.hero:not(:has(picture)) > div {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero h1,
+.hero h2 {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.hero p {
+  max-width: 1200px;
+  margin: 0.6em auto;
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+/* When there is no background image, text sits on the brand color -> white */
+.hero:not(:has(picture)) h1,
+.hero:not(:has(picture)) p {
+  color: #fff;
+}
+
+.hero:not(:has(picture)) a:any-link {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 10px 24px;
+  border-radius: 24px;
+  background-color: #fff;
+  color: var(--frescopa-color-primary, #00647d);
+  font-family: var(--body-font-family);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.hero:not(:has(picture)) a:any-link:hover {
+  background-color: var(--frescopa-color-tertiary, #eba439);
+  color: #fff;
+}
