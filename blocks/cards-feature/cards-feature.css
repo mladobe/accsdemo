@@ -1,0 +1,133 @@
+/* ============================================================
+   cards-feature — 2-up large feature cards
+   Migrated from https://www.frescopacommerce.com/ (.cards.block)
+   Values from source computed styles. Scoped to .cards-feature.
+   Decorated DOM: .cards-feature > ul > li
+                    > .cards-feature-card-image > picture > img
+                    > .cards-feature-card-body > h3|h4 + p + p > a
+   ============================================================ */
+
+.cards-feature {
+  --cards-feature-teal: rgb(0 100 125);
+  --cards-feature-teal-hover: rgb(0 82 103);
+
+  color: var(--text-color);
+}
+
+/* Card grid: single column on mobile, two equal columns on desktop */
+.cards-feature > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.cards-feature > ul > li {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background-color);
+  border-radius: 12px;
+  box-shadow: 0 10px 20px 0 rgb(0 0 0 / 12%);
+  overflow: hidden;
+}
+
+/* Image cell: full-bleed top, rounded top corners, fixed aspect */
+.cards-feature .cards-feature-card-image {
+  line-height: 0;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+}
+
+.cards-feature .cards-feature-card-image picture {
+  display: block;
+}
+
+.cards-feature .cards-feature-card-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 11 / 6;
+  object-fit: cover;
+}
+
+/* Body cell */
+.cards-feature .cards-feature-card-body {
+  margin: 30px 40px 34px;
+}
+
+.cards-feature .cards-feature-card-body h3,
+.cards-feature .cards-feature-card-body h4 {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+.cards-feature .cards-feature-card-body h4 {
+  font-size: 32px;
+  line-height: 1;
+  margin: 0 0 10px;
+}
+
+.cards-feature .cards-feature-card-body h3 {
+  font-size: 36px;
+  line-height: 1.167;
+  letter-spacing: 1.44px;
+  margin: 0 0 9px;
+}
+
+.cards-feature .cards-feature-card-body p {
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  line-height: 1.333;
+  color: var(--text-color);
+  margin: 10px 0;
+}
+
+/* CTA — teal pill. The CTA is authored as `<p><a></a></p>`; EDS may or may
+   not add `.button`, so style both the decorated button and the bare link in
+   the last paragraph. Override boilerplate burgundy a.button via `main` +
+   block specificity. */
+.cards-feature .cards-feature-card-body p:last-child {
+  margin-top: 20px;
+}
+
+main .cards-feature a.button:any-link,
+main .cards-feature .cards-feature-card-body p:last-child > a:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  margin: 0;
+  padding: 8px 19.2px;
+  border: 2px solid transparent;
+  border-radius: 24px;
+  background-color: var(--cards-feature-teal);
+  color: #fff;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+main .cards-feature a.button:any-link:hover,
+main .cards-feature a.button:any-link:focus,
+main .cards-feature .cards-feature-card-body p:last-child > a:any-link:hover,
+main .cards-feature .cards-feature-card-body p:last-child > a:any-link:focus {
+  background-color: var(--cards-feature-teal-hover);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Desktop: two equal cards side by side */
+@media (min-width: 900px) {
+  .cards-feature > ul {
+    flex-direction: row;
+  }
+
+  .cards-feature > ul > li {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

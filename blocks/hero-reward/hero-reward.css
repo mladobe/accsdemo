@@ -1,0 +1,128 @@
+/* ============================================================
+   hero-reward — rewards CTA banner
+   Migrated from frescopacommerce.com ".reward.block"
+   Teal + gift-ribbon artwork delivered as an SVG background.
+   Values extracted from source computed styles.
+   ============================================================ */
+
+/* Let the banner span the section's content column (source wrapper max-width 1360px) */
+.hero-reward-wrapper {
+  max-width: 1360px;
+}
+
+/* ROW = the visible banner (source .reward-content) */
+.hero-reward > div {
+  background-image: url("reward-banner-v1.svg?v=1");
+  background-color: #00647d; /* teal fallback (SVG rect fill) */
+  background-size: cover;
+  background-position: 15% 0%;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CELL = content column (source .reward-left) */
+.hero-reward > div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #fff;
+}
+
+/* Text group (heading + description), created in decorate() */
+.hero-reward .reward-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero-reward h1,
+.hero-reward h2,
+.hero-reward h3,
+.hero-reward h4,
+.hero-reward h5,
+.hero-reward h6 {
+  font-family: var(--heading-font-family);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 1.28px;
+  color: #fff;
+  margin: 0;
+}
+
+.hero-reward p {
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  line-height: 24px;
+  color: #fff;
+  margin: 0;
+}
+
+/* CTA — solid burgundy pill (source a.button.secondary rendered burgundy) */
+.hero-reward .reward-cta-wrapper {
+  margin: 0;
+}
+
+.hero-reward a,
+.hero-reward a.reward-cta {
+  display: inline-block;
+  background-color: rgb(149 53 29);
+  color: #fff;
+  padding: 8px 19.2px;
+  border: 3px solid rgb(149 53 29);
+  border-radius: 24px;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 1.28px;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hero-reward a:hover,
+.hero-reward a.reward-cta:hover {
+  background-color: var(--frescopa-burgundy);
+  border-color: var(--frescopa-burgundy);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Desktop: text left (cleared of the ribbon), CTA pushed to the right edge */
+@media (min-width: 900px) {
+  .hero-reward > div {
+    padding: 20px;
+    min-height: 214px; /* matches source banner proportions so the ribbon artwork renders full-size */
+  }
+
+  .hero-reward > div > div {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 24px;
+    padding-left: 252px; /* clears the gift-ribbon graphic on the left of the SVG */
+  }
+
+  .hero-reward .reward-text {
+    flex: 1;
+  }
+
+  .hero-reward h1,
+  .hero-reward h2,
+  .hero-reward h3,
+  .hero-reward h4,
+  .hero-reward h5,
+  .hero-reward h6 {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .hero-reward .reward-cta-wrapper {
+    flex: none;
+  }
+}

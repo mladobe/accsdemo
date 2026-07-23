@@ -71,3 +71,11 @@ footer .footer p {
         padding: 40px 32px 24px;
     }
 }
+
+/* Frescopa footer logo — constrain the oversized source SVG (natural 1391px) */
+footer .footer .default-content-wrapper img,
+footer .footer p:first-child img {
+  width: 180px;
+  height: auto;
+  max-width: 100%;
+}

@@ -1,0 +1,72 @@
+/* ============================================================
+   cards-tiles — compact 4-up category tile grid
+   Design migrated from https://www.frescopacommerce.com/
+   Values extracted from source computed styles.
+   ============================================================ */
+
+.cards-tiles > ul {
+  list-style: none;
+  margin: 40px 0 80px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.cards-tiles > ul > li {
+  width: 224px;
+  background-color: var(--background-color);
+  border-radius: 12px;
+  box-shadow: rgb(0 0 0 / 12%) 0 10px 20px 0;
+  padding: 30px 0 0;
+  overflow: hidden;
+}
+
+/* image cell — product image sits contained at the top of the tile */
+.cards-tiles .cards-tiles-card-image {
+  line-height: 0;
+}
+
+.cards-tiles .cards-tiles-card-image img {
+  width: 100%;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* body cell — centered linked serif title */
+.cards-tiles .cards-tiles-card-body {
+  text-align: center;
+}
+
+.cards-tiles .cards-tiles-card-body h5 {
+  margin: 19.2px 0 6px;
+  font-family: var(--heading-font-family);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0.96px;
+  color: var(--text-color);
+}
+
+.cards-tiles .cards-tiles-card-body a {
+  color: var(--link-color);
+  font-family: var(--heading-font-family);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0.96px;
+  text-decoration: underline;
+}
+
+.cards-tiles .cards-tiles-card-body a:hover {
+  color: var(--link-hover-color);
+}
+
+/* Desktop: distribute the four fixed-width tiles evenly */
+@media (min-width: 900px) {
+  .cards-tiles > ul {
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+  }
+}

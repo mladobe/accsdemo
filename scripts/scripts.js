@@ -123,6 +123,36 @@ function decorateButtons(main) {
 }
 
 /**
+ * Applies authored section metadata (the `.section-metadata` table) to each
+ * section as classes/styles, then removes the table. The commerce boilerplate's
+ * decorateSections does not handle this, so it is done here.
+ * @param {Element} main The main element
+ */
+function decorateSectionMetadata(main) {
+  main.querySelectorAll('div.section .section-metadata').forEach((meta) => {
+    const section = meta.closest('.section');
+    if (!section) return;
+    [...meta.children].forEach((row) => {
+      if (row.children.length >= 2) {
+        const key = row.children[0].textContent.trim().toLowerCase();
+        const value = row.children[1].textContent.trim();
+        if (key === 'style') {
+          value.split(',').forEach((s) => {
+            const cls = s.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+            if (cls) section.classList.add(cls);
+          });
+        } else if (key) {
+          section.dataset[key.replace(/[^a-z0-9]+(.)/g, (m, c) => c.toUpperCase())] = value;
+        }
+      }
+    });
+    const wrapper = meta.parentElement;
+    meta.remove();
+    if (wrapper && wrapper !== section && wrapper.children.length === 0) wrapper.remove();
+  });
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -131,6 +161,7 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  decorateSectionMetadata(main);
   decorateBlocks(main);
   decorateButtons(main);
 }

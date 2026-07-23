@@ -1,0 +1,130 @@
+/* Store Locator block
+ * Design migrated from https://www.frescopacommerce.com/
+ * Values extracted from source computed styles; see
+ * migration-work/store-locator-extracted.css
+ */
+
+.store-locator {
+  /* Coral background. The source layers a decorative ~900 KB hand-painted SVG
+   * brush-stroke texture on top; it is omitted here for performance (EDS
+   * "keep it 100"). A faint diagonal sheen approximates the painterly feel
+   * without measurable weight. */
+  background-color: rgb(220 110 82);
+  background-image:
+    linear-gradient(135deg, rgb(255 255 255 / 3%) 0%, transparent 35%, rgb(0 0 0 / 3%) 100%);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* shopfinder: side panel + map. Stacked on mobile, side-by-side on desktop. */
+.store-locator .shopfinder {
+  display: flex;
+  flex-direction: column;
+}
+
+.store-locator .sidepanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 40px 24px;
+  background-color: rgb(224 86 51);
+}
+
+.store-locator .sidepanel__title {
+  margin: 0 0 20px;
+  font-family: var(--heading-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 36px;
+  color: #fff;
+  text-align: left;
+}
+
+.store-locator .search__title {
+  margin: 5px 0;
+  font-family: var(--body-font-family);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: #fff;
+  text-align: left;
+}
+
+.store-locator .search__box {
+  display: flex;
+  align-items: center;
+}
+
+.store-locator .search__input {
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 56px;
+  padding: 1px 2px 1px 20px;
+  font-family: var(--body-font-family);
+  font-size: 15px;
+  color: #fff;
+  background-color: transparent;
+  border: 2px solid #fff;
+  border-radius: 100px;
+}
+
+.store-locator .search__input::placeholder {
+  color: rgb(255 255 255 / 80%);
+}
+
+.store-locator .search__input:hover {
+  border: 2px solid #fff;
+}
+
+.store-locator .search__input:focus {
+  outline: none;
+}
+
+.store-locator .search__button {
+  flex: 0 0 auto;
+  height: 50px;
+  min-width: 100px;
+  margin-left: -108px;
+  padding: 1px 6px;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--frescopa-burgundy);
+  background-color: #fff;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+}
+
+/* Map placeholder — shows the coral block background where Google Maps mounts.
+ * The runtime map integration is not implemented in this migration. */
+.store-locator .map {
+  min-height: 200px;
+}
+
+@media (min-width: 900px) {
+  .store-locator .shopfinder {
+    flex-direction: row;
+    align-items: stretch;
+    margin: 0 0 60px;
+  }
+
+  .store-locator .sidepanel {
+    flex: 0 0 400px;
+    width: 400px;
+    padding: 0 0 0 80px;
+  }
+
+  .store-locator .search__box {
+    max-width: 400px;
+  }
+
+  .store-locator .map {
+    flex: 4 1 auto;
+    min-height: 320px;
+  }
+}

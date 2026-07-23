@@ -1,0 +1,38 @@
+{
+  "variantName": "hero-reward",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-07-22T04:04:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.frescopacommerce.com/",
+    "originPage": "homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "cta-banner",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "background image + heading + description + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "mid/bottom-of-page promotional CTA banners",
+      "rewards / signup call-to-action banners with a dark background",
+      "full-width banners with heading + description + single CTA"
+    ],
+    "notSuitableFor": [
+      "top-of-page light teaser (use hero-teaser)",
+      "content-heavy sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index", "/contact-us"],
+    "reuseCount": 2,
+    "lastUsed": "2026-07-22T04:12:00.000Z"
+  }
+}

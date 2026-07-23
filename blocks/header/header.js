@@ -3,7 +3,7 @@ import { events } from '@dropins/tools/event-bus.js';
 
 import { tryRenderAemAssetsImage } from '@dropins/tools/lib/aem/assets.js';
 import { getConfigValue } from '@dropins/tools/lib/aem/configs.js';
-import { getMetadata } from '../../scripts/aem.js';
+import { getMetadata, decorateIcons } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 import { fetchPlaceholders, getProductLink, rootLink } from '../../scripts/commerce.js';
 
@@ -172,7 +172,15 @@ export default async function decorate(block) {
 
   // load nav as fragment
   const navMeta = getMetadata('nav');
-  const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
+  let navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
+  // When content is served under /content (local aem up + DA content tree),
+  // prefer the migrated nav fragment there before the boilerplate default.
+  if (!navMeta) {
+    const contentNav = await fetch('/content/nav.plain.html', { method: 'HEAD' })
+      .then((r) => (r.ok ? '/content/nav' : null))
+      .catch(() => null);
+    if (contentNav) navPath = contentNav;
+  }
   const fragment = await loadFragment(navPath);
 
   // decorate nav DOM
@@ -181,7 +189,7 @@ export default async function decorate(block) {
   nav.id = 'nav';
   while (fragment.firstElementChild) nav.append(fragment.firstElementChild);
 
-  const classes = ['brand', 'sections', 'tools'];
+  const classes = ['announcements', 'brand', 'sections', 'tools'];
   classes.forEach((c, i) => {
     const section = nav.children[i];
     if (section) section.classList.add(`nav-${c}`);
@@ -193,6 +201,19 @@ export default async function decorate(block) {
     brandLink.className = '';
     brandLink.closest('.button-container').className = '';
   }
+  // Replace the brand link text with the Frescopa logo icon. The icon is
+  // rendered from the code host (/icons/frescopa_logo.svg) via decorateIcons,
+  // avoiding DA media ingestion that breaks SVG optimization.
+  navBrand.querySelectorAll('a').forEach((link) => {
+    if (!link.getAttribute('aria-label')) {
+      link.setAttribute('aria-label', link.textContent.trim() || 'Home - Frescopa');
+    }
+    link.textContent = '';
+    const logo = document.createElement('span');
+    logo.className = 'icon icon-frescopa_logo';
+    link.append(logo);
+  });
+  decorateIcons(navBrand);
 
   const navSections = nav.querySelector('.nav-sections');
   if (navSections) {
@@ -221,7 +242,22 @@ export default async function decorate(block) {
       });
   }
 
-  const navTools = nav.querySelector('.nav-tools');
+  let navTools = nav.querySelector('.nav-tools');
+  if (!navTools) {
+    // EDS drops empty sections, so the authored (empty) tools div may be absent.
+    // Recreate it so tool controls (concierge, cart, search, account) have a home.
+    navTools = document.createElement('div');
+    navTools.classList.add('nav-tools');
+    nav.append(navTools);
+  }
+
+  /** Brand Concierge */
+  const brandConciergeLink = document.createElement('a');
+  brandConciergeLink.className = 'nav-concierge-link';
+  brandConciergeLink.href = rootLink('/brand-concierge');
+  brandConciergeLink.textContent = 'Brand Concierge';
+  brandConciergeLink.setAttribute('aria-label', 'Brand Concierge');
+  navTools.append(brandConciergeLink);
 
   /** Wishlist */
   const wishlist = document.createRange().createContextualFragment(`

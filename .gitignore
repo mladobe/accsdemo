@@ -15,3 +15,8 @@ scripts/__dropins__/**/*.map
 # Ensure these files are tracked
 !CLAUDE.md
 !AGENTS.md
+migration-work/navigation-validation/
+tools/importer/*.bundle.js
+tools/importer/reports/
+tools/importer/urls-*.txt
+.migration/
