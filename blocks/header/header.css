@@ -164,6 +164,12 @@ li.nav-drop img {
   object-fit: contain;
 }
 
+header nav .nav-brand .icon-frescopa_logo {
+  display: inline-block;
+  width: 128px;
+  height: auto;
+}
+
 header nav .nav-brand img {
   width: 128px;
   height: auto;

@@ -3,7 +3,7 @@ import { events } from '@dropins/tools/event-bus.js';
 
 import { tryRenderAemAssetsImage } from '@dropins/tools/lib/aem/assets.js';
 import { getConfigValue } from '@dropins/tools/lib/aem/configs.js';
-import { getMetadata } from '../../scripts/aem.js';
+import { getMetadata, decorateIcons } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 import { fetchPlaceholders, getProductLink, rootLink } from '../../scripts/commerce.js';
 
@@ -201,12 +201,19 @@ export default async function decorate(block) {
     brandLink.className = '';
     brandLink.closest('.button-container').className = '';
   }
-  // ensure the logo link is accessible even though it contains only an image/icon
+  // Replace the brand link text with the Frescopa logo icon. The icon is
+  // rendered from the code host (/icons/frescopa_logo.svg) via decorateIcons,
+  // avoiding DA media ingestion that breaks SVG optimization.
   navBrand.querySelectorAll('a').forEach((link) => {
-    if (!link.textContent.trim() && !link.getAttribute('aria-label')) {
-      link.setAttribute('aria-label', 'Home - Frescopa');
+    if (!link.getAttribute('aria-label')) {
+      link.setAttribute('aria-label', link.textContent.trim() || 'Home - Frescopa');
     }
+    link.textContent = '';
+    const logo = document.createElement('span');
+    logo.className = 'icon icon-frescopa_logo';
+    link.append(logo);
   });
+  decorateIcons(navBrand);
 
   const navSections = nav.querySelector('.nav-sections');
   if (navSections) {
