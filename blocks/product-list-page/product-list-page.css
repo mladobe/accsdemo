@@ -113,6 +113,30 @@
     z-index: 2;
 }
 
+/* Product grid — keep a responsive multi-column layout at every width so
+   product images never blow up to full container width on small screens. */
+.block.product-list-page .product-discovery-product-list__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-small);
+}
+
+.block.product-list-page .dropin-product-item-card {
+    max-width: 100%;
+}
+
+.block.product-list-page .dropin-product-item-card__image-container,
+.block.product-list-page .dropin-product-item-card__image {
+    width: 100%;
+}
+
+.block.product-list-page .dropin-product-item-card__image img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+}
+
 /* Media Queries */
 @media only screen and (min-width: 768px) {
     .block.product-list-page .search__wrapper {
@@ -121,6 +145,10 @@
             "facets product-list"
             ". pagination";
         grid-template-columns: 270px 1fr;
+    }
+
+    .block.product-list-page .product-discovery-product-list__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .block.product-list-page .search__view-facets {

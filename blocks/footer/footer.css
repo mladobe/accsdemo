@@ -1,19 +1,87 @@
 footer {
-    background-color: var(--color-neutral-100);
+    background-color: var(--frescopa-color-background);
     font: var(--type-body-2-default-font);
     letter-spacing: var(--type-body-2-default-letter-spacing);
 }
 
 footer .footer > div {
     margin: auto;
-    max-width: 1200px;
+    max-width: var(--site-width);
     padding: 40px 24px 24px;
 }
 
 footer .footer p {
-    margin: 0;
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--frescopa-color-text);
 }
 
+footer li a,
+footer p a {
+    font-size: 13px;
+    font-weight: 300;
+    text-decoration: none;
+    color: var(--frescopa-color-text);
+}
+
+footer li a:hover,
+footer p a:hover {
+    text-decoration: underline;
+}
+
+/* Brand logo — constrain the oversized footer logo image */
+footer .footer p:first-of-type a {
+    display: inline-block;
+}
+
+footer .footer img {
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+}
+
+footer h6 {
+    font-family: roboto, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: var(--frescopa-color-text);
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+footer li {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--frescopa-color-text);
+}
+
+/* Lay the flat default content out into responsive columns so the link
+   groups sit side-by-side like the source, instead of one tall stack. */
+footer .footer .default-content-wrapper {
+    column-gap: 40px;
+}
+
+footer .footer .default-content-wrapper h6 {
+    break-inside: avoid;
+}
+
+@media (min-width: 900px) {
+    footer .footer > div {
+        padding: 40px 32px 10px;
+    }
+
+    footer .footer .default-content-wrapper {
+        column-count: 4;
+    }
+}
+
+/* Store switcher (multistore) */
 .storeview-switcher-button {
     background: transparent;
     padding-left: 0;
@@ -64,10 +132,4 @@ footer .footer p {
     display: block;
     list-style-type: none;
     margin-bottom: var(--spacing-small);
-}
-
-@media (min-width: 900px) {
-    footer .footer > div {
-        padding: 40px 32px 24px;
-    }
 }

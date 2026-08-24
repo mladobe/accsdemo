@@ -187,6 +187,17 @@ export default async function decorate(block) {
     if (section) section.classList.add(`nav-${c}`);
   });
 
+  // Guarantee all named sections exist, even when the authored nav fragment
+  // omits an (empty) section such as tools — otherwise later queries return
+  // null and decoration throws.
+  classes.forEach((c) => {
+    if (!nav.querySelector(`.nav-${c}`)) {
+      const section = document.createElement('div');
+      section.classList.add(`nav-${c}`);
+      nav.append(section);
+    }
+  });
+
   const navBrand = nav.querySelector('.nav-brand');
   const brandLink = navBrand.querySelector('.button');
   if (brandLink) {
