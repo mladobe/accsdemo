@@ -45,9 +45,15 @@ header nav[aria-expanded='true'] {
   header nav {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    place-content: center space-between;
+    align-items: center;
     gap: 0 32px;
     max-width: 1264px;
+
+    /* Auto height so the full-width announcement bar and the main nav row
+       stack instead of overlapping inside a single fixed-height row. */
+    height: auto;
+    min-height: var(--nav-height);
     padding: 0 32px;
   }
 
@@ -877,7 +883,10 @@ body:has(.seller-assisted-buying-banner) {
    top of the main nav row (see .nav-announcements order/flex). */
 header nav .nav-announcements {
   order: -1;
-  flex: 0 0 100%;
+
+  /* Full-bleed row: basis of 100vw forces it onto its own flex row above
+     the main nav, so brand/sections/tools stay aligned on the row below. */
+  flex: 0 0 100vw;
   width: 100vw;
   margin-left: calc(50% - 50vw);
   background-color: #a33532;
