@@ -131,6 +131,117 @@
           }
         },
         {
+          "title": "Cards Feature",
+          "id": "cards-feature",
+          "model": "cards-feature",
+          "filter": "cards-feature",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Cards Feature Card",
+          "id": "cards-feature-card",
+          "model": "cards-feature-card",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2,
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div:nth-child(1)>picture>img[src]"
+                },
+                {
+                  "name": "imageAlt",
+                  "selector": "div:nth-child(1)>picture>img[alt]"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(2)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Cards Product",
+          "id": "cards-product",
+          "model": "cards-product",
+          "filter": "cards-product",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Cards Product Card",
+          "id": "cards-product-card",
+          "model": "cards-product-card",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2,
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div:nth-child(1)>picture>img[src]"
+                },
+                {
+                  "name": "imageAlt",
+                  "selector": "div:nth-child(1)>picture>img[alt]"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(2)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Cards Tiles",
+          "id": "cards-tiles",
+          "model": "cards-tiles",
+          "filter": "cards-tiles",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Cards Tiles Card",
+          "id": "cards-tiles-card",
+          "model": "cards-tiles-card",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2,
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div:nth-child(1)>picture>img[src]"
+                },
+                {
+                  "name": "imageAlt",
+                  "selector": "div:nth-child(1)>picture>img[alt]"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(2)"
+                }
+              ]
+            }
+          }
+        },
+        {
           "title": "Carousel",
           "id": "carousel",
           "model": "carousel",
@@ -262,6 +373,48 @@
           }
         },
         {
+          "title": "Hero Reward",
+          "id": "hero-reward",
+          "model": "hero-reward",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 1,
+              "fields": [
+                {
+                  "name": "text",
+                  "selector": "div>div"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Hero Teaser",
+          "id": "hero-teaser",
+          "model": "hero-teaser",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 1,
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div>div>picture>img[src]"
+                },
+                {
+                  "name": "alt",
+                  "selector": "div>div>picture>img[alt]"
+                },
+                {
+                  "name": "text",
+                  "selector": "div>div>h1"
+                }
+              ]
+            }
+          }
+        },
+        {
           "title": "Targeted Block",
           "id": "targeted-block",
           "model": "targeted-block",
@@ -272,12 +425,54 @@
           }
         },
         {
+          "title": "Blog List",
+          "id": "blog-list",
+          "model": "blog-list",
+          "plugins": {
+            "da": {
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Store Locator",
+          "id": "store-locator",
+          "model": "store-locator",
+          "plugins": {
+            "da": {
+              "rows": 2,
+              "columns": 1,
+              "fields": [
+                {
+                  "name": "heading",
+                  "selector": "div:nth-child(1)"
+                },
+                {
+                  "name": "prompt",
+                  "selector": "div:nth-child(2)"
+                }
+              ]
+            }
+          }
+        },
+        {
           "title": "Commerce Account Header",
           "id": "commerce-account-header",
           "model": "commerce-account-header",
           "plugins": {
             "da": {
               "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Commerce Account Nav",
+          "id": "commerce-account-nav",
+          "model": "commerce-account-nav",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
             }
           }
         },
@@ -299,6 +494,237 @@
           "plugins": {
             "da": {
               "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Company Hierarchy",
+          "id": "commerce-b2b-company-hierarchy",
+          "model": "commerce-b2b-company-hierarchy",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Negotiable Quote Template",
+          "id": "commerce-b2b-negotiable-quote-template",
+          "model": "commerce-b2b-negotiable-quote-template",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Negotiable Quote",
+          "id": "commerce-b2b-negotiable-quote",
+          "model": "commerce-b2b-negotiable-quote",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Approval Flow",
+          "id": "commerce-b2b-po-approval-flow",
+          "model": "commerce-b2b-po-approval-flow",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Approval Rule Details",
+          "id": "commerce-b2b-po-approval-rule-details",
+          "model": "commerce-b2b-po-approval-rule-details",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Approval Rule Form",
+          "id": "commerce-b2b-po-approval-rule-form",
+          "model": "commerce-b2b-po-approval-rule-form",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Approval Rules List",
+          "id": "commerce-b2b-po-approval-rules-list",
+          "model": "commerce-b2b-po-approval-rules-list",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Checkout Success",
+          "id": "commerce-b2b-po-checkout-success",
+          "model": "commerce-b2b-po-checkout-success",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Comment Form",
+          "id": "commerce-b2b-po-comment-form",
+          "model": "commerce-b2b-po-comment-form",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Comments List",
+          "id": "commerce-b2b-po-comments-list",
+          "model": "commerce-b2b-po-comments-list",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Company Purchase Orders",
+          "id": "commerce-b2b-po-company-purchase-orders",
+          "model": "commerce-b2b-po-company-purchase-orders",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Customer Purchase Orders",
+          "id": "commerce-b2b-po-customer-purchase-orders",
+          "model": "commerce-b2b-po-customer-purchase-orders",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Header",
+          "id": "commerce-b2b-po-header",
+          "model": "commerce-b2b-po-header",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO History Log",
+          "id": "commerce-b2b-po-history-log",
+          "model": "commerce-b2b-po-history-log",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Require Approval Purchase Orders",
+          "id": "commerce-b2b-po-require-approval-purchase-orders",
+          "model": "commerce-b2b-po-require-approval-purchase-orders",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B PO Status",
+          "id": "commerce-b2b-po-status",
+          "model": "commerce-b2b-po-status",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Quick Order",
+          "id": "commerce-b2b-quick-order",
+          "model": "commerce-b2b-quick-order",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Quote Checkout",
+          "id": "commerce-b2b-quote-checkout",
+          "model": "commerce-b2b-quote-checkout",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Requisition List Sharing",
+          "id": "commerce-b2b-requisition-list-sharing",
+          "model": "commerce-b2b-requisition-list-sharing",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Requisition List View",
+          "id": "commerce-b2b-requisition-list-view",
+          "model": "commerce-b2b-requisition-list-view",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce B2B Requisition List",
+          "id": "commerce-b2b-requisition-list",
+          "model": "commerce-b2b-requisition-list",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
             }
           }
         },
@@ -327,6 +753,82 @@
           "title": "Commerce Checkout",
           "id": "commerce-checkout",
           "model": "commerce-checkout",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Accept Invitation",
+          "id": "commerce-company-accept-invitation",
+          "model": "commerce-company-accept-invitation",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Create",
+          "id": "commerce-company-create",
+          "model": "commerce-company-create",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Credit",
+          "id": "commerce-company-credit",
+          "model": "commerce-company-credit",
+          "plugins": {
+            "da": {
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Profile",
+          "id": "commerce-company-profile",
+          "model": "commerce-company-profile",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Roles Permissions",
+          "id": "commerce-company-roles-permissions",
+          "model": "commerce-company-roles-permissions",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Structure",
+          "id": "commerce-company-structure",
+          "model": "commerce-company-structure",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Company Users",
+          "id": "commerce-company-users",
+          "model": "commerce-company-users",
           "plugins": {
             "da": {
               "rows": 1,
@@ -371,6 +873,17 @@
           "title": "Commerce Create Return",
           "id": "commerce-create-return",
           "model": "commerce-create-return",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Customer Company",
+          "id": "commerce-customer-company",
+          "model": "commerce-customer-company",
           "plugins": {
             "da": {
               "rows": 1,
@@ -544,6 +1057,28 @@
           "title": "Commerce Search Order",
           "id": "commerce-search-order",
           "model": "commerce-search-order",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Seller Assisted Buying Activity",
+          "id": "commerce-seller-assisted-buying-activity",
+          "model": "commerce-seller-assisted-buying-activity",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 2
+            }
+          }
+        },
+        {
+          "title": "Commerce Seller Assisted Buying Settings",
+          "id": "commerce-seller-assisted-buying-settings",
+          "model": "commerce-seller-assisted-buying-settings",
           "plugins": {
             "da": {
               "rows": 1,

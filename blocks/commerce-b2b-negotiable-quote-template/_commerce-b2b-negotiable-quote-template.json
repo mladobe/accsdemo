@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B Negotiable Quote Template",
+    "id": "commerce-b2b-negotiable-quote-template",
+    "model": "commerce-b2b-negotiable-quote-template",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

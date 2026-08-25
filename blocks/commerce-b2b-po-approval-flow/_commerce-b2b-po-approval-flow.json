@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B PO Approval Flow",
+    "id": "commerce-b2b-po-approval-flow",
+    "model": "commerce-b2b-po-approval-flow",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

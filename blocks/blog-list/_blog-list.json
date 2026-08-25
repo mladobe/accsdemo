@@ -1,0 +1,36 @@
+{
+  "definitions": [{
+    "title": "Blog List",
+    "id": "blog-list",
+    "model": "blog-list",
+    "plugins": {
+      "da": {
+        "type": "key-value-block"
+      }
+    }
+  }],
+  "models": [{
+    "id": "blog-list",
+    "fields": [
+      {
+        "component": "text",
+        "name": "index",
+        "label": "Query Index",
+        "description": "Path to a query-index.json (defaults to /query-index.json)"
+      },
+      {
+        "component": "text",
+        "name": "path-prefix",
+        "label": "Path Prefix",
+        "description": "Only include posts whose path starts with this prefix (defaults to /blog/)"
+      },
+      {
+        "component": "text",
+        "name": "limit",
+        "label": "Limit",
+        "description": "Maximum number of posts to display"
+      }
+    ]
+  }],
+  "filters": []
+}

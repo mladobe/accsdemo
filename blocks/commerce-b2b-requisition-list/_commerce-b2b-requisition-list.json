@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B Requisition List",
+    "id": "commerce-b2b-requisition-list",
+    "model": "commerce-b2b-requisition-list",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

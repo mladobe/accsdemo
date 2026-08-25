@@ -1,0 +1,41 @@
+{
+  "definitions": [
+    {
+      "title": "Store Locator",
+      "id": "store-locator",
+      "model": "store-locator",
+      "plugins": {
+        "da": {
+          "rows": 2,
+          "columns": 1,
+          "fields": [
+            { "name": "heading", "selector": "div:nth-child(1)" },
+            { "name": "prompt", "selector": "div:nth-child(2)" }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "store-locator",
+      "fields": [
+        {
+          "component": "richtext",
+          "name": "heading",
+          "value": "",
+          "label": "Heading",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "prompt",
+          "value": "Find Another Location",
+          "label": "Search Prompt Text",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

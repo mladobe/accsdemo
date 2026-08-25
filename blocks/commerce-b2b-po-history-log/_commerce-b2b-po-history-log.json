@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B PO History Log",
+    "id": "commerce-b2b-po-history-log",
+    "model": "commerce-b2b-po-history-log",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

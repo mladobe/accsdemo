@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B PO Status",
+    "id": "commerce-b2b-po-status",
+    "model": "commerce-b2b-po-status",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B Requisition List Sharing",
+    "id": "commerce-b2b-requisition-list-sharing",
+    "model": "commerce-b2b-requisition-list-sharing",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

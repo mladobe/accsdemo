@@ -32,6 +32,9 @@
           "...": "../blocks/cards/_*.json#/definitions"
         },
         {
+          "...": "../blocks/cards-*/_*.json#/definitions"
+        },
+        {
           "...": "../blocks/carousel/_*.json#/definitions"
         },
         {
@@ -48,7 +51,16 @@
           "...": "../blocks/hero/_*.json#/definitions"
         },
         {
+          "...": "../blocks/hero-*/_*.json#/definitions"
+        },
+        {
           "...": "../blocks/targeted-block/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/blog-list/_*.json#/definitions"
+        },
+        {
+          "...": "../blocks/store-locator/_*.json#/definitions"
         },
         {
           "...": "../blocks/commerce-*/_*.json#/definitions"
