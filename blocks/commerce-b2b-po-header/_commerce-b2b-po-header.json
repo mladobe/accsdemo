@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B PO Header",
+    "id": "commerce-b2b-po-header",
+    "model": "commerce-b2b-po-header",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

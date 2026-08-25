@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Seller Assisted Buying Activity",
+    "id": "commerce-seller-assisted-buying-activity",
+    "model": "commerce-seller-assisted-buying-activity",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

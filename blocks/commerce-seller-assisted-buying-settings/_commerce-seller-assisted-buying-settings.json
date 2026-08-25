@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Seller Assisted Buying Settings",
+    "id": "commerce-seller-assisted-buying-settings",
+    "model": "commerce-seller-assisted-buying-settings",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

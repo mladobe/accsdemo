@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B Quick Order",
+    "id": "commerce-b2b-quick-order",
+    "model": "commerce-b2b-quick-order",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

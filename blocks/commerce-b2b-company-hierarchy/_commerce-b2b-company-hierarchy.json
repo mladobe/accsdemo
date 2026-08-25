@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B Company Hierarchy",
+    "id": "commerce-b2b-company-hierarchy",
+    "model": "commerce-b2b-company-hierarchy",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

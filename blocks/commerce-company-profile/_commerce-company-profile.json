@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Company Profile",
+    "id": "commerce-company-profile",
+    "model": "commerce-company-profile",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

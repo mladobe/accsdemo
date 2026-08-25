@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Company Accept Invitation",
+    "id": "commerce-company-accept-invitation",
+    "model": "commerce-company-accept-invitation",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

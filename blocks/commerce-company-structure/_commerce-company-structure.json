@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Company Structure",
+    "id": "commerce-company-structure",
+    "model": "commerce-company-structure",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

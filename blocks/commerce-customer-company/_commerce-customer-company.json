@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Customer Company",
+    "id": "commerce-customer-company",
+    "model": "commerce-customer-company",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

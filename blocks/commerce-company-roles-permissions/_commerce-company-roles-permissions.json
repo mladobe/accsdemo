@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce Company Roles Permissions",
+    "id": "commerce-company-roles-permissions",
+    "model": "commerce-company-roles-permissions",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}

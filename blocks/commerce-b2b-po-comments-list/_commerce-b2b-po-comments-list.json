@@ -1,0 +1,15 @@
+{
+  "definitions": [{
+    "title": "Commerce B2B PO Comments List",
+    "id": "commerce-b2b-po-comments-list",
+    "model": "commerce-b2b-po-comments-list",
+    "plugins": {
+      "da": {
+        "rows": 1,
+        "columns": 2
+      }
+    }
+  }],
+  "models": [],
+  "filters": []
+}
