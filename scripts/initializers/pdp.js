@@ -119,6 +119,14 @@ await initializeDropin(async () => {
     fetchPlaceholders('placeholders/pdp.json'),
   ]);
 
+  // If the sku doesn't resolve to a real product (e.g. a catalog sku/urlKey
+  // mismatch), and we are not in UE, there's a problem. Bail out here instead
+  // of mounting the dropins with empty data, which crashes downstream
+  // containers (e.g. WishlistToggle) that assume a product is present.
+  if (!product && !IS_UE) {
+    return loadErrorPage();
+  }
+
   const langDefinitions = {
     default: {
       ...labels,
